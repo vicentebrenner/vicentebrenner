@@ -2,10 +2,10 @@
 
 # Vicente Brenner
 
-**Técnico em Informática · Desenvolvedor Full Stack & Mobile**
-**IT Technician · Full Stack & Mobile Developer**
+**Desenvolvedor Júnior Full Stack & Mobile · Técnico em Informática**
+**Junior Full Stack & Mobile Developer · IT Technician**
 
-📍 Montenegro, RS — Brasil · 🇧🇷 Português (nativo) · 🇺🇸 English (C1 / Advanced)
+📍 Montenegro, RS — Brasil · 💼 Remoto / Remote · 🇧🇷 Português (nativo) · 🇺🇸 English (C1 / Advanced)
 
 [![Email](https://img.shields.io/badge/Email-vicentebrenner10@gmail.com-0e75b6?style=flat&logo=gmail&logoColor=white)](mailto:vicentebrenner10@gmail.com)
 [![Instagram](https://img.shields.io/badge/Instagram-@vicentebrenner-E4405F?style=flat&logo=instagram&logoColor=white)](https://instagram.com/vicentebrenner)
@@ -16,11 +16,11 @@
 
 ## 🇧🇷 Sobre mim
 
-Sou técnico em Informática formado pelo Colégio Sinodal Progresso (2026) e desenvolvedor focado em aplicações web e mobile, com backend em Java/Spring Boot. Gosto de construir projetos completos, do banco de dados à interface, e de aprender fazendo. Estou em busca de oportunidades de estágio e primeiro emprego na área de desenvolvimento.
+Sou desenvolvedor júnior e técnico em Informática formado pelo Colégio Sinodal Progresso (2026). Tenho mais de um ano de experiência em estágio na área de desenvolvimento e atualmente trabalho de forma remota e autônoma (PJ/MEI), com foco em aplicações web e mobile e backend em Java/Spring Boot. Gosto de construir projetos completos, do banco de dados à interface, e de aprender fazendo.
 
 ## 🇺🇸 About me
 
-I'm a certified IT Technician (Colégio Sinodal Progresso, 2026) and a developer focused on web and mobile applications, with a Java/Spring Boot backend background. I enjoy building complete projects, from the database to the user interface, and learning by doing. I'm looking for internship and entry-level opportunities in software development.
+I'm a junior developer and IT Technician (Colégio Sinodal Progresso, 2026). I have over a year of internship experience in software development and currently work remotely as a freelance developer (self-employed), focused on web and mobile applications with a Java/Spring Boot backend. I enjoy building complete projects, from the database to the user interface, and learning by doing.
 
 ---
 
@@ -60,5 +60,5 @@ I'm a certified IT Technician (Colégio Sinodal Progresso, 2026) and a developer
 
 ## 📫 Contato / Contact
 
-Aberto a estágios, vagas júnior e projetos colaborativos.
-Open to internships, junior roles and collaborations.
+Aberto a vagas como desenvolvedor júnior, projetos freelance e colaborações.
+Open to junior developer roles, freelance projects and collaborations.
