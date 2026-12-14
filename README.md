@@ -26,6 +26,8 @@ I'm a junior developer and IT Technician (Colégio Sinodal Progresso, 2026). I h
 
 ## 🛠️ Tecnologias / Tech stack
 
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat&logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat&logo=dotnet&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
@@ -47,7 +49,16 @@ I'm a junior developer and IT Technician (Colégio Sinodal Progresso, 2026). I h
 | Projeto / Project | Descrição / Description | Stack |
 |---|---|---|
 | [**Projeto Integrador**](https://github.com/vicentebrenner/Projeto-Integrador) | 🇧🇷 Projeto final do curso técnico, feito em equipe (TI22), com backend, frontend e aplicativo mobile. <br> 🇺🇸 Technical course capstone built as a team, with backend, frontend and a mobile app. | Spring Boot · JavaScript · Docker |
+| [**Churrasdora**](https://play.google.com/store/apps/details?id=com.churrasdora.app) | 🇧🇷 App de planejamento de churrasco: calcula quanto comprar de carne, petiscos e carvão, salva o histórico e tem painel administrativo. Disponível na [Play Store](https://play.google.com/store/apps/details?id=com.churrasdora.app) e na [web](https://vicentebrenner.com/churrasdora/). <br> 🇺🇸 Barbecue planning app: calculates how much meat, snacks and charcoal to buy, keeps an event history and has an admin panel. Available on the Play Store and on the web. | ASP.NET Core · EF Core · PostgreSQL · JWT |
 | [**MovieCrud**](https://github.com/vicentebrenner/MovieCrud) | 🇧🇷 CRUD de filmes com interface moderna. <br> 🇺🇸 Movie CRUD app with a modern UI. | React · TypeScript · Vite |
+
+---
+
+## 📸 Capturas de tela / Screenshots
+
+| Churrasdora | Churrasdora (login) | Music Makers | Music Makers (login) |
+|:---:|:---:|:---:|:---:|
+| <img src="assets/churrasdora-calculadora.jpg" width="170" alt="Calculadora do Churrasdora"> | <img src="assets/churrasdora-login.jpg" width="230" alt="Login do Churrasdora"> | <img src="assets/musicmakers-home.jpg" width="230" alt="Página inicial do Music Makers"> | <img src="assets/musicmakers-login.jpg" width="230" alt="Login do Music Makers"> |
 
 ---
 
