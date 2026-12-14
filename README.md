@@ -1,27 +1,64 @@
-<h1 align="center">Hi 👋, I'm Vicente Brenner</h1>
-<h3 align="center">Computer Technician | Mobile & Backend Developer | Java • Spring Boot • Flutter • Vue.js | Advanced English 🇺🇸</h3>
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=vicentebrenner&label=Profile%20views&color=0e75b6&style=flat" alt="vicentebrenner" /> </p>
+# Vicente Brenner
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=vicentebrenner" alt="vicentebrenner" /></a> </p>
+**Técnico em Informática · Desenvolvedor Full Stack & Mobile**
+**IT Technician · Full Stack & Mobile Developer**
 
-<p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
+📍 Montenegro, RS — Brasil · 🇧🇷 Português (nativo) · 🇺🇸 English (C1 / Advanced)
 
-- 📫 How to reach me **vicentebrenner10@gmail.com**
+[![Email](https://img.shields.io/badge/Email-vicentebrenner10@gmail.com-0e75b6?style=flat&logo=gmail&logoColor=white)](mailto:vicentebrenner10@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-@vicentebrenner-E4405F?style=flat&logo=instagram&logoColor=white)](https://instagram.com/vicentebrenner)
 
-- ⚡ Fun fact **Coffee + Code = Happiness**
+</div>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://instagram.com/vicentebrenner" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="vicentebrenner" height="30" width="40" /></a>
-</p>
+---
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kotlinlang.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> </p>
+## 🇧🇷 Sobre mim
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=vicentebrenner&show_icons=true&locale=en&layout=compact" alt="vicentebrenner" /></p>
+Sou técnico em Informática formado pelo Colégio Sinodal Progresso (2026) e desenvolvedor focado em aplicações web e mobile, com backend em Java/Spring Boot. Gosto de construir projetos completos, do banco de dados à interface, e de aprender fazendo. Estou em busca de oportunidades de estágio e primeiro emprego na área de desenvolvimento.
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=vicentebrenner&show_icons=true&locale=en" alt="vicentebrenner" /></p>
+## 🇺🇸 About me
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=vicentebrenner&" alt="vicentebrenner" /></p>
+I'm a certified IT Technician (Colégio Sinodal Progresso, 2026) and a developer focused on web and mobile applications, with a Java/Spring Boot backend background. I enjoy building complete projects, from the database to the user interface, and learning by doing. I'm looking for internship and entry-level opportunities in software development.
 
+---
+
+## 🛠️ Tecnologias / Tech stack
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat&logo=vuedotjs&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+
+---
+
+## 🚀 Projetos / Projects
+
+| Projeto / Project | Descrição / Description | Stack |
+|---|---|---|
+| [**Projeto Integrador**](https://github.com/vicentebrenner/Projeto-Integrador) | 🇧🇷 Projeto final do curso técnico, feito em equipe (TI22), com backend, frontend e aplicativo mobile. <br> 🇺🇸 Technical course capstone built as a team, with backend, frontend and a mobile app. | Spring Boot · JavaScript · Docker |
+| [**MovieCrud**](https://github.com/vicentebrenner/MovieCrud) | 🇧🇷 CRUD de filmes com interface moderna. <br> 🇺🇸 Movie CRUD app with a modern UI. | React · TypeScript · Vite |
+
+---
+
+## 🎓 Formação e certificados / Education & certificates
+
+- **Curso Técnico em Informática** — Colégio Sinodal Progresso, Montenegro/RS · Concluído em 2026 / Completed in 2026
+- **Inglês Avançado / Advanced English** — Yázigi Montenegro · 170h · Concluído em 03/12/2026 · Nível equivalente a **C1** (Pearson GSE / CEFR)
+
+---
+
+## 📫 Contato / Contact
+
+Aberto a estágios, vagas júnior e projetos colaborativos.
+Open to internships, junior roles and collaborations.
