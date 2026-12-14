@@ -8,6 +8,7 @@
 📍 Montenegro, RS — Brasil · 💼 Remoto / Remote · 🇧🇷 Português (nativo) · 🇺🇸 English (C1 / Advanced)
 
 [![Email](https://img.shields.io/badge/Email-vicentebrenner10@gmail.com-0e75b6?style=flat&logo=gmail&logoColor=white)](mailto:vicentebrenner10@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Vicente_Brenner-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vicente-brenner-4a036935b/)
 [![Instagram](https://img.shields.io/badge/Instagram-@vicentebrenner-E4405F?style=flat&logo=instagram&logoColor=white)](https://instagram.com/vicentebrenner)
 
 </div>
