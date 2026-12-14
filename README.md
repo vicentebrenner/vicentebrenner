@@ -16,11 +16,11 @@
 
 ## 🇧🇷 Sobre mim
 
-Sou desenvolvedor júnior e técnico em Informática formado pelo Colégio Sinodal Progresso (2026). Tenho mais de um ano de experiência em estágio na área de desenvolvimento e atualmente trabalho de forma remota e autônoma (PJ/MEI), com foco em aplicações web e mobile e backend em Java/Spring Boot. Gosto de construir projetos completos, do banco de dados à interface, e de aprender fazendo.
+Sou desenvolvedor júnior e técnico em Informática formado pelo Colégio Sinodal Progresso (2026). Tenho mais de um ano de experiência em estágio na área de desenvolvimento e atualmente trabalho de forma remota e autônoma, com foco em aplicações web e mobile e backend em Java/Spring Boot. Gosto de construir projetos completos, do banco de dados à interface, e de aprender fazendo.
 
 ## 🇺🇸 About me
 
-I'm a junior developer and IT Technician (Colégio Sinodal Progresso, 2026). I have over a year of internship experience in software development and currently work remotely as a freelance developer (self-employed), focused on web and mobile applications with a Java/Spring Boot backend. I enjoy building complete projects, from the database to the user interface, and learning by doing.
+I'm a junior developer and IT Technician (Colégio Sinodal Progresso, 2026). I have over a year of internship experience in software development and currently work remotely as a freelance developer, focused on web and mobile applications with a Java/Spring Boot backend. I enjoy building complete projects, from the database to the user interface, and learning by doing.
 
 ---
 
