@@ -65,6 +65,7 @@ I'm a junior developer and IT Technician (Colégio Sinodal Progresso, 2026). I h
 
 ## 🎓 Formação e certificados / Education & certificates
 
+- **Bacharelado em Ciência da Computação** — Unisinos (semipresencial) · Cursando, início em 2027 / In progress, starting 2027
 - **Curso Técnico em Informática** — Colégio Sinodal Progresso, Montenegro/RS · Concluído em 2026 / Completed in 2026
 - **Inglês Avançado / Advanced English** — Yázigi Montenegro · 170h · Concluído em 03/12/2026 · Nível equivalente a **C1** (Pearson GSE / CEFR)
 
