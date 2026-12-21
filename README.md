@@ -49,7 +49,7 @@ I'm a junior developer and IT Technician (Colégio Sinodal Progresso, 2026). I h
 
 | Projeto / Project | Descrição / Description | Stack |
 |---|---|---|
-| [**Projeto Integrador**](https://github.com/vicentebrenner/Projeto-Integrador) | 🇧🇷 Projeto final do curso técnico, feito em equipe (TI22), com backend, frontend e aplicativo mobile. <br> 🇺🇸 Technical course capstone built as a team, with backend, frontend and a mobile app. | Spring Boot · JavaScript · Docker |
+| [**Music Makers**](https://github.com/vicentebrenner/Music-Makers) | 🇧🇷 Projeto final do curso técnico, feito em equipe (TI22), com backend, frontend e aplicativo mobile. <br> 🇺🇸 Technical course capstone built as a team, with backend, frontend and a mobile app. | Spring Boot · JavaScript · Docker |
 | [**Churrasdora**](https://play.google.com/store/apps/details?id=com.churrasdora.app) | 🇧🇷 App de planejamento de churrasco: calcula quanto comprar de carne, petiscos e carvão, salva o histórico e tem painel administrativo. Disponível na [Play Store](https://play.google.com/store/apps/details?id=com.churrasdora.app) e na [web](https://vicentebrenner.com/churrasdora/). <br> 🇺🇸 Barbecue planning app: calculates how much meat, snacks and charcoal to buy, keeps an event history and has an admin panel. Available on the Play Store and on the web. | ASP.NET Core · EF Core · PostgreSQL · JWT |
 | [**MovieCrud**](https://github.com/vicentebrenner/MovieCrud) | 🇧🇷 CRUD de filmes com interface moderna. <br> 🇺🇸 Movie CRUD app with a modern UI. | React · TypeScript · Vite |
 
