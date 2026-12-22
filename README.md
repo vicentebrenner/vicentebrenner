@@ -8,8 +8,7 @@
 📍 Montenegro, RS — Brasil · 💼 Remoto / Remote · 🇧🇷 Português (nativo) · 🇺🇸 English (C1 / Advanced)
 
 [![Email](https://img.shields.io/badge/Email-vicentebrenner10@gmail.com-0e75b6?style=flat&logo=gmail&logoColor=white)](mailto:vicentebrenner10@gmail.com)
-[![Site](https://img.shields.io/badge/Site-vicentebrenner.com-FF6A00?style=flat&logo=googlechrome&logoColor=white)](https://vicentebrenner.com/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Vicente_Brenner-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vicente-brenner-4a036935b/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Vicente_Brenner-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vicentebrenner/)
 [![Instagram](https://img.shields.io/badge/Instagram-@vicentebrenner-E4405F?style=flat&logo=instagram&logoColor=white)](https://instagram.com/vicentebrenner)
 
 </div>
@@ -18,11 +17,15 @@
 
 ## 🇧🇷 Sobre mim
 
-Sou desenvolvedor júnior e técnico em Informática formado pelo Colégio Sinodal Progresso (2026). Tenho mais de um ano de experiência em estágio na área de desenvolvimento e atualmente trabalho de forma remota e autônoma, com foco em aplicações web e mobile e backend em Java/Spring Boot. Gosto de construir projetos completos, do banco de dados à interface, e de aprender fazendo.
+Sou desenvolvedor júnior e técnico em Informática pelo Colégio Sinodal Progresso (2026). Trabalho como freelancer remoto na Dealer Equity System, uma plataforma com IA para concessionárias, com Angular, TypeScript, Node.js e PostgreSQL. Antes, fiz mais de um ano de estágio em desenvolvimento e QA na WS Work.
+
+Nos meus projetos uso também Java com Spring Boot, C# com ASP.NET Core e React. Os três abaixo estão no ar e podem ser testados.
 
 ## 🇺🇸 About me
 
-I'm a junior developer and IT Technician (Colégio Sinodal Progresso, 2026). I have over a year of internship experience in software development and currently work remotely as a freelance developer, focused on web and mobile applications with a Java/Spring Boot backend. I enjoy building complete projects, from the database to the user interface, and learning by doing.
+I'm a junior developer and IT Technician (Colégio Sinodal Progresso, 2026). I work remotely as a freelancer at Dealer Equity System, an AI platform for car dealerships, using Angular, TypeScript, Node.js and PostgreSQL. Before that, I spent over a year as a development and QA intern at WS Work.
+
+In my own projects I also use Java with Spring Boot, C# with ASP.NET Core and React. The three below are live and you can try them.
 
 ---
 
@@ -37,6 +40,7 @@ I'm a junior developer and IT Technician (Colégio Sinodal Progresso, 2026). I h
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat&logo=postgresql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
@@ -47,25 +51,49 @@ I'm a junior developer and IT Technician (Colégio Sinodal Progresso, 2026). I h
 
 ## 🚀 Projetos / Projects
 
-| Projeto / Project | Descrição / Description | Stack |
-|---|---|---|
-| [**Music Makers**](https://github.com/vicentebrenner/Music-Makers) | 🇧🇷 Projeto final do curso técnico, feito em equipe (TI22), com backend, frontend e aplicativo mobile. <br> 🇺🇸 Technical course capstone built as a team, with backend, frontend and a mobile app. | Spring Boot · JavaScript · Docker |
-| [**Churrasdora**](https://github.com/vicentebrenner/Churrasdora) | 🇧🇷 App de planejamento de churrasco: calcula quanto comprar de carne, petiscos e carvão, salva o histórico e tem painel administrativo. Disponível na [Play Store](https://play.google.com/store/apps/details?id=com.churrasdora.app) e na [web](https://churrasdora.vicentebrenner.com/). <br> 🇺🇸 Barbecue planning app: calculates how much meat, snacks and charcoal to buy, keeps an event history and has an admin panel. Available on the Play Store and on the web. | ASP.NET Core · EF Core · PostgreSQL · JWT |
-| [**MovieCrud**](https://github.com/vicentebrenner/MovieCrud) | 🇧🇷 CRUD de filmes com interface moderna. <br> 🇺🇸 Movie CRUD app with a modern UI. | React · TypeScript · Vite |
+### MyFinance
 
----
+[Abrir / Open](https://myfinance.vicentebrenner.com/) · [Testar sem conta / Try the demo](https://myfinance.vicentebrenner.com/demonstracao) · [Código / Code](https://github.com/vicentebrenner/myfinance)
 
-## 📸 Capturas de tela / Screenshots
+🇧🇷 Painel financeiro pessoal que mostra quanto vai sobrar no fim do mês, com orçamento, contas a vencer e metas.<br>
+🇺🇸 Personal finance dashboard that shows how much will be left at the end of the month, with budgets, upcoming bills and savings goals.
 
-| Churrasdora | Churrasdora (login) | Music Makers | Music Makers (login) |
-|:---:|:---:|:---:|:---:|
-| <img src="assets/churrasdora-calculadora.jpg" width="170" alt="Calculadora do Churrasdora"> | <img src="assets/churrasdora-login.jpg" width="230" alt="Login do Churrasdora"> | <img src="assets/musicmakers-home.jpg" width="230" alt="Página inicial do Music Makers"> | <img src="assets/musicmakers-login.jpg" width="230" alt="Login do Music Makers"> |
+`React` `TypeScript` `PostgreSQL` `Flutter` `Cloudflare Workers` `Playwright`
+
+<a href="https://github.com/vicentebrenner/myfinance"><img src="assets/myfinance.webp" width="700" alt="Início do MyFinance no computador e no celular"></a>
+
+### Music Makers
+
+[Abrir / Open](https://musicmakers.vicentebrenner.com/) · [Código / Code](https://github.com/vicentebrenner/Music-Makers)
+
+🇧🇷 Agenda, caixa, repertório e vagas para bandas. Nasceu como projeto final do curso técnico, feito com o Jean, e depois ganhou uma versão nova.<br>
+🇺🇸 Schedule, cash book, setlists and openings for bands. It started as my technical course capstone, built with Jean, and later got a new version.
+
+`Java` `Spring Boot` `React` `TypeScript` `PostgreSQL` `Docker`
+
+<a href="https://github.com/vicentebrenner/Music-Makers"><img src="assets/music-makers.webp" width="700" alt="Página inicial e agenda do Music Makers"></a>
+
+### Churrasdora
+
+[Abrir / Open](https://churrasdora.vicentebrenner.com/) · [Google Play](https://play.google.com/store/apps/details?id=com.churrasdora.app) · [Código / Code](https://github.com/vicentebrenner/Churrasdora)
+
+🇧🇷 Calcula quanto comprar para o churrasco, monta a lista, chama os convidados e divide a conta.<br>
+🇺🇸 Works out how much to buy for a barbecue, builds the shopping list, invites guests and splits the bill.
+
+`C#` `ASP.NET Core` `EF Core` `PostgreSQL` `JavaScript` `Capacitor`
+
+<a href="https://github.com/vicentebrenner/Churrasdora"><img src="assets/churrasdora.webp" width="700" alt="Quatro telas do Churrasdora no celular"></a>
+
+### Hardware
+
+🇧🇷 Também mexo com ESP32 e sensores de temperatura, umidade, distância e presença. Em [esp32-cyd](https://github.com/vicentebrenner/esp32-cyd) estão um painel de atalhos Bluetooth, um relógio com clima e um monitor de PC, todos em C++.<br>
+🇺🇸 I also work with ESP32 boards and temperature, humidity, distance and presence sensors. [esp32-cyd](https://github.com/vicentebrenner/esp32-cyd) has a Bluetooth shortcut panel, a clock with weather and a PC monitor, all in C++.
 
 ---
 
 ## 🎓 Formação e certificados / Education & certificates
 
-- **Bacharelado em Ciência da Computação** — Unisinos (semipresencial) · Cursando, início em 2027 / In progress, starting 2027
+- **Bacharelado em Ciência da Computação** — Unisinos (semipresencial) · Início em 2027 / Starting in 2027
 - **Curso Técnico em Informática** — Colégio Sinodal Progresso, Montenegro/RS · Concluído em 2026 / Completed in 2026
 - **Inglês Avançado / Advanced English** — Yázigi Montenegro · 170h · Concluído em 03/12/2026 · Nível equivalente a **C1** (Pearson GSE / CEFR)
 
