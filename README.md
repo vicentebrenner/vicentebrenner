@@ -55,8 +55,8 @@ In my own projects I also use Java with Spring Boot, C# with ASP.NET Core and Re
 
 [Abrir / Open](https://myfinance.vicentebrenner.com/) · [Testar sem conta / Try the demo](https://myfinance.vicentebrenner.com/demonstracao) · [Código / Code](https://github.com/vicentebrenner/myfinance)
 
-🇧🇷 Painel financeiro pessoal que mostra quanto vai sobrar no fim do mês, com orçamento, contas a vencer e metas.<br>
-🇺🇸 Personal finance dashboard that shows how much will be left at the end of the month, with budgets, upcoming bills and savings goals.
+🇧🇷 Painel financeiro pessoal que mostra quanto vai sobrar no fim do mês, com orçamento, cartões, assinaturas, metas e importação de extrato.<br>
+🇺🇸 Personal finance dashboard that shows how much will be left at the end of the month, with budgets, credit cards, subscriptions, savings goals and bank statement import.
 
 `React` `TypeScript` `PostgreSQL` `Flutter` `Cloudflare Workers` `Playwright`
 
@@ -66,8 +66,8 @@ In my own projects I also use Java with Spring Boot, C# with ASP.NET Core and Re
 
 [Abrir / Open](https://musicmakers.vicentebrenner.com/) · [Código / Code](https://github.com/vicentebrenner/Music-Makers)
 
-🇧🇷 Agenda, caixa, repertório e vagas para bandas. Nasceu como projeto final do curso técnico, feito com o Jean, e depois ganhou uma versão nova.<br>
-🇺🇸 Schedule, cash book, setlists and openings for bands. It started as my technical course capstone, built with Jean, and later got a new version.
+🇧🇷 Agenda, financeiro, repertório com modo palco e vagas para bandas. Nasceu como projeto final do curso técnico, feito com o Jean, e depois ganhou uma versão nova.<br>
+🇺🇸 Schedule, finances, songs with a stage mode and openings for bands. It started as my technical course capstone, built with Jean, and later got a new version.
 
 `Java` `Spring Boot` `React` `TypeScript` `PostgreSQL` `Docker`
 
