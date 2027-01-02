@@ -66,12 +66,12 @@ In my own projects I also use Java with Spring Boot, C# with ASP.NET Core and Re
 
 [Abrir / Open](https://musicmakers.vicentebrenner.com/) · [Código / Code](https://github.com/vicentebrenner/Music-Makers)
 
-🇧🇷 Agenda, financeiro, repertório com modo palco e vagas para bandas. Nasceu como projeto final do curso técnico, feito com o Jean, e depois ganhou uma versão nova.<br>
-🇺🇸 Schedule, finances, songs with a stage mode and openings for bands. It started as my technical course capstone, built with Jean, and later got a new version.
+🇧🇷 Agenda, negociação de shows, financeiro, repertório com modo palco e vagas para bandas. Nasceu como projeto final do curso técnico, feito com o Jean, e depois ganhou uma versão nova.<br>
+🇺🇸 Schedule, gig deals, finances, songs with a stage mode and openings for bands. It started as my technical course capstone, built with Jean, and later got a new version.
 
 `Java` `Spring Boot` `React` `TypeScript` `PostgreSQL` `Docker`
 
-<a href="https://github.com/vicentebrenner/Music-Makers"><img src="assets/music-makers.webp" width="700" alt="Página inicial e agenda do Music Makers"></a>
+<a href="https://github.com/vicentebrenner/Music-Makers"><img src="assets/music-makers.webp" width="700" alt="Página inicial e negociações de shows do Music Makers"></a>
 
 ### Churrasdora
 
